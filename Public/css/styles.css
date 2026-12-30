@@ -165,11 +165,6 @@ set color etc in root
   filter: var(--extlinkcolour);
 }
 
-/* admin mark for guestbook / comment replies*/
-.adminmark {
-color: var(--accent);
-}
-
 
 /* fun font styling */
 

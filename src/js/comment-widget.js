@@ -390,7 +390,7 @@ if(data.Moderated == false) {
     name.innerText = 'Guest'; // Change 'Guest' to whatever you want
 }
 if(data.Admin == true) {
-name.insertAdjacentHTML('beforeend', " <span class='adminmark'>[Admin]</span> ");
+name.insertAdjacentHTML('beforeend', " <img src='images/siteimgs/star.png' style='width:15px; height:15px' title='admin' alt='admin'> ");
 }
     comment.appendChild(name);
 
