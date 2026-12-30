@@ -1,15 +1,9 @@
 ---
 title: Guest Book
 layout: layouts/base.njk
+style: gbook
 eleventyExcludeFromCollections: true
 ---
-
-<style>
-  [href^="http"]:not([href*="flap"]):not(:has(img))::after {
-    content: none !important;
-    display: none !important;
-  }
-</style>
 
 
 ### Guestbook 

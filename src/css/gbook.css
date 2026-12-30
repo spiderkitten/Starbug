@@ -1,4 +1,3 @@
-@import "style.css";
 
 /*
 Guestbook is Ayano's comment widget  
@@ -228,3 +227,9 @@ display: flex;
 .c-input {
 margin-right: 5px;
 }
+
+/* remove external link icon from links */
+    [href^="http"]:not([href*="flap"]):not(:has(img))::after {
+    content: none !important;
+    display: none !important;
+    }
