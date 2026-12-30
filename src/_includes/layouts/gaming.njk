@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+---
+<div>
+          {{ content | safe }}
+</div>          
+          <!-- next/previous nav -->
+          <nav id="nextprev">
+          {% if nextPost.url %}
+          <a class="next" href="{{ nextPost.url }}">« Next</a> |
+          {% endif %}
+          <a href="../gaming.html">Gaming Archives</a>
+          {% if prevPost.url %}
+          | <a class="previous" href="{{ prevPost.url }}">Previous »</a>
+          {% endif %}
+          </nav>
+
+
+<div class="textbox">
+<h3>Comments</h3>
+<div id="c_widget"></div>
+<script src="/js/comment-widget.js"></script>
+</div>

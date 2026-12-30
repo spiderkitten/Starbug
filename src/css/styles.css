@@ -1,0 +1,280 @@
+:root {
+  /* Let the browser handle light and dark automatically */
+  color-scheme: light dark;
+
+  /* Two system-font stacks: sans for body, serif for headings */
+  --font-body: system-ui, sans-serif;
+  --font-head: edo, ui-serif, Georgia, "Iowan Old Style", serif;
+  /* Purple/pink palette. light-dark() picks the light value first, dark second */
+  --bg: light-dark(#fdf4fa, #1a141f);
+  --text: light-dark(#2a1f2d, #ece0ef);
+  --muted: light-dark(#6f5d77, #a892b0);
+  --accent: light-dark(#a21caf, #ff7ab6);
+  --border: light-dark(#ecd9ec, #3a2f40);
+
+
+/* External Link Icon */
+  /* colour: https://angel-rs.github.io/css-color-filter-generator/ */
+
+  --extlink: url(../images/siteimgs/external_link.png);
+  --extlinkcolour: brightness(0) saturate(100%) invert(57%) sepia(17%) saturate(1262%) hue-rotate(314deg) brightness(114%) contrast(83%);
+
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 0 1rem;
+}
+
+/* Site header */
+header {
+  text-align: center;
+  padding-block: 2rem;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.0rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Main content */
+main {
+  padding-block: 2rem;
+}
+
+/* Site footer */
+footer {
+  margin-top: 4rem;
+  padding-block: 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+/* Links */
+a {
+  color: var(--muted);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Headings */
+h1,
+h2, h3 {
+  font-family: var(--font-head);
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 2.5rem;
+}
+
+h1, h2, h3 {
+  color: var(--accent);
+}
+
+
+/* CUSTOM CSS */
+
+@font-face {
+  font-family: edo;
+  src: url(/fonts/edo.woff);
+}
+
+#changelog strong {
+font-family: var(--font-head);
+color: var(--accent);
+filter: opacity(70%);
+}
+
+p {
+margin-left: 20px;
+}
+
+p span {
+  display: block;
+}
+
+figure {
+text-align:center;
+}
+
+figcaption {
+color: var(--font-body);
+font-size: 0.85rem;
+}
+
+.highlight {
+padding-left: 15px;
+margin-left: 20px;
+border-width: 0px;
+border-left: 5px;
+border-style: solid;
+border-color: var(--accent);
+font-size: 1rem ;
+color: var(--accent);
+filter: opacity(70%);
+}
+
+/* External Link Icon */
+/* 
+icon that displays at the end of an external link 
+see credits page for link to tutorial
+set color etc in root
+*/
+
+[href^="http"]:not([href*="flap"]):not(:has(img))::after{
+  content: '(external link)';
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  text-indent: 1em;
+  white-space: nowrap;
+  overflow: hidden;
+  background-image: var(--extlink);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 75% auto;
+  vertical-align: text-bottom;
+  filter: var(--extlinkcolour);
+}
+
+/* fun font styling */
+
+rainbow-text {
+  background-image: linear-gradient(to left, violet, indigo, blue, green, rgb(254, 211, 102), orange, red);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight:bold;
+} 
+
+/* turns text upside down 
+the last line reverses the text, I don't use that but have left it here in case its useful
+*/
+.upsidedown {
+  display: Inline-block;
+  transform: rotate(180deg);
+/*transform: scaleY(-1);*/ 
+}
+
+/* indenting the button walls */
+
+.buttonwall {
+margin-left: 20px;
+}
+
+/* swing images */
+
+.swing:hover{
+    animation-name: swing;
+        -webkit-animation-name: swing;
+        -moz-animation-name: swing;
+    animation-duration: 1s;
+        -webkit-animation-duration: 1s;
+        -moz-animation-duration: 1s;
+}
+
+    @keyframes swing {
+        20% {transform: rotate3d(0, 0, 1, 15deg);}
+        40% {transform: rotate3d(0, 0, 1, -10deg);}
+        60% {transform: rotate3d(0, 0, 1, 5deg);}
+        80% {transform: rotate3d(0, 0, 1, -5deg);}
+        to  {transform: rotate3d(0, 0, 1, 0deg);}
+    }
+
+/* Blog category icons */
+
+ul.no-bullets {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.youtube {
+    padding-left:5px;
+    list-style-image: url('/images/blog/youtube.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+}
+
+.now {
+    padding-left:5px;
+    list-style-image: url('/images/blog/now.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}
+
+.movie {
+    padding-left:5px;
+    list-style-image: url('/images/blog/movie.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}
+
+.web {
+    padding-left:5px;
+    list-style-image: url('/images/blog/web.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}
+
+.academic {
+    padding-left:5px;
+    list-style-image: url('/images/blog/academic.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}
+
+.blog {
+    padding-left:5px;
+    list-style-image: url('/images/blog/blog.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}
+
+.gaming {
+    padding-left:5px;
+    list-style-image: url('/images/blog/gaming.png');
+    background-repeat: no-repeat;
+    list-style-type: none;
+    vertical-align: middle;
+    filter: var(--extlinkcolour);
+}

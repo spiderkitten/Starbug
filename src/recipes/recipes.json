@@ -1,0 +1,6 @@
+{
+  "content_type": "recipes",
+  "layout": "layouts/recipes",
+  "cssFile": "recipes.css",
+  "tags": "recipes"
+}
