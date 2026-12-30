@@ -142,6 +142,10 @@ color: var(--accent);
 filter: opacity(70%);
 }
 
+.adminmark {
+color: orange;
+}
+
 /* External Link Icon */
 /* 
 icon that displays at the end of an external link 
