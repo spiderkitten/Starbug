@@ -142,10 +142,6 @@ color: var(--accent);
 filter: opacity(70%);
 }
 
-.adminmark {
-color: orange;
-}
-
 /* External Link Icon */
 /* 
 icon that displays at the end of an external link 
@@ -168,6 +164,12 @@ set color etc in root
   vertical-align: text-bottom;
   filter: var(--extlinkcolour);
 }
+
+/* admin mark for guestbook / comment replies*/
+.adminmark {
+color: var(--accent);
+}
+
 
 /* fun font styling */
 
