@@ -23,6 +23,7 @@ const s_nameId = '455218446';
 const s_websiteId = '2060860369';
 const s_textId = '914180306';
 const s_moderatedId = '2024664561';
+const s_adminId = '416872594';
 const s_pageId = '98561914';
 const s_replyId = '75636761';
 const s_sheetId = '1uulUQ3R4Rpl-YwTHKav3O-YOmtk1kdOklpcJmwebi6g';
@@ -112,6 +113,8 @@ const v_formHtml = `
         <textarea class="c-input c-textInput" name="entry.${s_textId}" id="entry.${s_textId}" style="height:100px;   max-width: 100%;" rows="4" cols="50"  maxlength="${s_maxLength}" required></textarea>
 
 <input name="entry.${s_moderatedId}" id="entry.${s_moderatedId}" type="hidden" readonly value="false">
+<input name="entry.${s_adminId}" id="entry.${s_adminId}" type="hidden" readonly value="false">
+
     </div>
 
 
@@ -385,6 +388,9 @@ function createComment(data) {
     name.className = 'c-name';
 if(data.Moderated == false) {
     name.innerText = 'Guest'; // Change 'Guest' to whatever you want
+}
+if(data.Admin == true) {
+name.insertAdjacentHTML('beforeend', " <span class='adminmark'>[Admin]</span> ");
 }
     comment.appendChild(name);
 

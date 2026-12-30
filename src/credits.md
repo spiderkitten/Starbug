@@ -22,7 +22,12 @@ Everything this site is made with.
 - this is fine cat with frypan in the placeholder image on recipe pages is from <a href="https://www.flaticon.com/free-sticker/cooking_4743087">Flaticon</a> (placeholder image made by me) 
 
 ### Guestbook / Comments 
-- <a href="https://virtualobserver.moe/ayano/comment-widget">ayano's neocities comment widget</a>  
+
+<div class="highlight">Note: on neocities, Virtual Observer's guestbook/comment system requires either a free neocities account that was created **prior to 2024**, or a premium neocities account. this is due to neocities' content security protocol for newer accounts.</div> 
+
+- <a href="https://virtualobserver.moe/ayano/comment-widget">Virtual Observer's neocities comment widget</a>  
+- <a href="https://frills.dev/blog/231023-add-moderation-to-comment-widget/">Frill's Guide to adding moderation to Virtual Observer's comment widget</a>
+- <a href="https://loveberry.nekoweb.org/resources/snippets/guide/admin/">Loveberry's Admin Mark for Virtual Observer's comment widget</a>
 
 ### Credits Page  
 - Counter on Credits page <a href="https://daniele63.com/coding_tricks#visitorCounterDiv">tutorial</a>  by Daniele 
