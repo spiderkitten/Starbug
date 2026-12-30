@@ -1,7 +1,7 @@
 ---
 title: Guest Book
 layout: layouts/base.njk
-style: gbook
+pageIsGbook: true
 eleventyExcludeFromCollections: true
 ---
 
