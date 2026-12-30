@@ -107,7 +107,7 @@ h1, h2, h3 {
   src: url(/fonts/edo.woff);
 }
 
-#changelog strong {
+strong {
 font-family: var(--font-head);
 color: var(--accent);
 filter: opacity(70%);
@@ -209,8 +209,11 @@ margin-left: 20px;
         to  {transform: rotate3d(0, 0, 1, 0deg);}
     }
 
-/* Blog category icons */
 
+li::marker {
+  color: var(--accent);
+}
+ 
 ul.no-bullets {
     list-style-type: none;
     margin: 0;

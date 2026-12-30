@@ -5,7 +5,7 @@ lastmod:
 description: 
 icon: movie
 tags:
-  - movie
+  - movies
 ---
 
 

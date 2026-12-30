@@ -5,7 +5,7 @@ eleventyExcludeFromCollections: true
 
 ---
 
-<div id="changelog"> 
+ 
 
  ## Changelog  
 
@@ -18,4 +18,4 @@ Just a way to look back on all the updates I have made. I'll add every main upda
 
   {%- endfor -%}
 
-</div> 
+ 
