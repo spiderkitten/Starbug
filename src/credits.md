@@ -20,6 +20,7 @@ Everything this site is made with.
 ### Images 
 - UFO on 404 page by <a href="https://www.flaticon.com/free-sticker/ufo_7690954">Flaticon</a>
 - this is fine cat with frypan in the placeholder image on recipe pages is from <a href="https://www.flaticon.com/free-sticker/cooking_4743087">Flaticon</a> (placeholder image made by me) 
+- admin star on guestbook page by <a href="https://www.flaticon.com/free-icon/star_1828884">flaticon</a>
 
 ### Guestbook / Comments 
 
