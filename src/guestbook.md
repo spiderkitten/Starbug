@@ -4,6 +4,14 @@ layout: layouts/base.njk
 eleventyExcludeFromCollections: true
 ---
 
+<style>
+  [href^="http"]:not([href*="flap"]):not(:has(img))::after {
+    content: none !important;
+    display: none !important;
+  }
+</style>
+
+
 ### Guestbook 
 
 <div class="textbox">
