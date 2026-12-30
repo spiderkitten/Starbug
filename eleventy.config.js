@@ -28,7 +28,7 @@ eleventyConfig.addPassthroughCopy("./src/css");
   return {
     dir: {
       input: "src",
-      output: "public",
+      output: "Public",
       includes: "_includes",
     },
   };
