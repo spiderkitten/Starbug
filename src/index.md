@@ -1,5 +1,5 @@
 ---
-title: Hiii!
+title: Home
 layout: layouts/base.njk
 eleventyExcludeFromCollections: true
 ---

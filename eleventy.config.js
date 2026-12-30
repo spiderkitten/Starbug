@@ -32,9 +32,6 @@ eleventyConfig.addPassthroughCopy("./src/css");
       includes: "_includes",
     },
   };
-
-
-
 }
 
 

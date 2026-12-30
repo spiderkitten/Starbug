@@ -1,5 +1,5 @@
 ---
-title: Post Archive
+title: Blog
 layout: layouts/base.njk
 ---
 
