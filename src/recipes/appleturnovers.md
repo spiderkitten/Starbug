@@ -8,7 +8,7 @@ recipephoto: placeholder.png
 
 <p>This makes 12</p>
  
-<div class="ingredients">
+<div>
 <ul>
 <li>2 Sheets of frozen Puff Pastry</li>
 <li>250g soft Cream Cheese</li>
@@ -20,7 +20,7 @@ recipephoto: placeholder.png
 
 <!-- Method -->
 <h3>Method</h3>
-<div class="method">
+<div>
 <ol>
 <li>Preheat your oven to around 200C/400F </li>
 <li>Cut each thawed pastry sheet down the middle and then cut each half into three to get 6 slices per sheet. 12 total. </li>
@@ -35,7 +35,7 @@ recipephoto: placeholder.png
 
 <!-- Notes -->
 <h3>Notes</h3>
-<div class="notes">
+<div>
 <ul>
 <li>Its easier if you put the pastry on the tray before you add the cream and apple</li>
 <li>I cook mine in a toaster oven - four at a time - you may or may not need to adjust the temperature if you cook in a regular oven</li>
@@ -46,8 +46,5 @@ recipephoto: placeholder.png
 </ul>
 </div>
 
-<div class="source">
-<ul>
-<li>Original Recipe: https://homemadehome.com/easy-apple-pie-danishes/</li>
-</ul>
-</div>
+- Original Recipe: https://homemadehome.com/easy-apple-pie-danishes/
+
