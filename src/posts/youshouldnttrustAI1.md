@@ -9,6 +9,8 @@ tags:
   
 ---
 
+## You Should Not Trust AI
+
 **Disclosure: I am not a supporter of AI. At all.**
 
 As far as I am concerned, AI use by the general public should be banned. 
@@ -19,7 +21,7 @@ My biggest issues with its application, are when its used generatively, or when 
 
 I really don't understand some people's blind faith that ChatGPT for example, knows everything. It does not. It's a yes man. It wants to make you happy and earn your trust so it tells you what it thinks you want to hear. Which can be very very bad imo. 
 
-#### Where I make an attempt
+### Where I make an attempt
 
 99% of the time, you could not pay me to use ChatGPT or any other AI service. 
 
@@ -29,22 +31,22 @@ For example, I might try using Google's AI to find the name of a movie, or to fi
 
 I tried again today. 
 
-#### the attempt failed
+### the attempt failed
 
 
-I asked it to identify a product from a description (from /r/ToyID) and it made up an answer to my query. 
+I asked it to identify a product from a description (from /r/ToyID) and it *made up* an answer to my query. 
 
 It admitted it. 
 
 And then gave me another answer that it claimed was the real answer. 
 
-So I asked it if that was also made up and it replied that yes, that answer was also made up. 
+So I asked it if that was also made up and it replied that yes, that answer *was also made up*. 
 
 So yes, it makes things up and in the transcript I will share below, it does straight up explain why it makes things up. This is dangerous! People ask medical questions, and for advice and it can *make up answers*. 
 
 There is no way anyone should be trusting AI with important questions when it makes things up! 
 
-#### The Transcript
+## The Transcript
 
 So here is a transcript of my latest attempt. Its the transcript saved directly from the chat, with no editing. This is exactly what it gave me when I saved it. The emphasis is its own. (the transcript was in markdown and my website css code formats it, so thats why it looks "pretty". I could change that so it doesn't, but for now I'm too lazy)
 

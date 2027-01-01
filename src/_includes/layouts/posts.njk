@@ -1,23 +1,25 @@
 ---
 layout: layouts/base.njk
 ---
-
-<div>
-  <h2>{{ title }}</h2>
-</div>     
+    
 
 <div>
           {{ content | safe }}
 </div>          
           <!-- next/previous nav -->
+
           <nav id="nextprev">
-          {% if nextPost.url %}
-          <a class="next" href="{{ nextPost.url }}">« Next</a> |
-          {% endif %}
-          <a href="../posts.html">Blog Archives</a>
+
           {% if prevPost.url %}
-          | <a class="previous" href="{{ prevPost.url }}">Previous »</a>
+          <a class="previous" href="{{ prevPost.url }}">«  Previous </a>
           {% endif %}
+
+          <a href="../blog.html">Blog Archives</a>
+
+          {% if nextPost.url %}
+          <a class="next" href="{{ nextPost.url }}">Next »</a> 
+          {% endif %}
+
           </nav>
 </article>
 

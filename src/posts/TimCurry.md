@@ -8,6 +8,7 @@ tags:
   - movies
 ---
 
+## RIP Tim Curry
 
 So today I woke up to the news that Tim Curry had passed away. 
 
@@ -64,11 +65,9 @@ But he continued to work, mostly did a lot of voice work in cartoons, and appear
 
 In 2025 Time Curry did an interview with Ben Mankiewicz on CBS Mornings. When asked if he feared death Tim Curry said:  
  
-        <div>
-          <span>
-No, I don’t fear death. I try to avoid it, as I think we all do! But I suspect that in the end, I will welcome it. I think it may be very comforting to go bye-bye, and I want to earn it! I want to earn the privilege of not being here. I think I might very well embrace it."
-          </span> 
-        </div> 
+
+<div class="highlight">No, I don’t fear death. I try to avoid it, as I think we all do! But I suspect that in the end, I will welcome it. I think it may be very comforting to go bye-bye, and I want to earn it! I want to earn the privilege of not being here. I think I might very well embrace it."</div>
+
 
 He died August 25th 2026. 
 

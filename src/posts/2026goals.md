@@ -8,6 +8,8 @@ tags:
   - untagged
 ---
 
+## 2026 Goals 
+
 #### Contemplation
 
 I've been thinking a lot about what goals I want to set myself for 2026 in terms of what I read and watch. 

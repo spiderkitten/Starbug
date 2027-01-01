@@ -130,8 +130,14 @@ color: var(--font-body);
 font-size: 0.85rem;
 }
 
+cite {
+color: var(--text);
+font-size: 0.85rem;
+}
+
 .highlight {
 padding-left: 15px;
+margin-bottom: 10px;
 margin-left: 20px;
 border-width: 0px;
 border-left: 5px;
@@ -214,7 +220,7 @@ margin-left: 20px;
 li::marker {
   color: var(--accent);
 }
- 
+
 ul.no-bullets {
     list-style-type: none;
     margin: 0;
