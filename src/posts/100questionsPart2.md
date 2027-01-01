@@ -4,8 +4,14 @@ date: 2026-01-05
 lastmod: 
 description: 
 icon: web
-tags: 
+tags:   
+- untagged
+
+draft: true
+permalink: false
+eleventyExcludeFromCollections: true
 ---
+
 
 So, I found this questionnaire which was originally created by Mouseling.net (you can find it [here](https://mouseling.net/100webmaster)) and I thought I would try and answer some of the questions. 
 

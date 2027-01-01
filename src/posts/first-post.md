@@ -5,7 +5,7 @@ lastmod:
 description: this is my first post!
 icon: blog
 tags:
-
+  - untagged
 ---
 
 <h3>Where I start writing things I guess</h3>

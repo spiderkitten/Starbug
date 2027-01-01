@@ -5,6 +5,7 @@ lastmod:
 description: 
 icon: blog
 tags:
+  - untagged
 ---
 
 #### Contemplation

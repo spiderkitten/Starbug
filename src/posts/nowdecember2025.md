@@ -6,7 +6,6 @@ description:
 icon: now
 tags:
   - now
-  - gaming
 ---
 
 ### /now December 2025  
